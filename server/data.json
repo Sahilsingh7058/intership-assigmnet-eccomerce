@@ -1,0 +1,117 @@
+{
+  "users": [
+    {
+      "id": "645d4061-1b8f-4f35-aff5-c0ea249d4652",
+      "name": "Admin",
+      "email": "admin@example.com",
+      "passwordHash": "3009092e4fcf65f85d5dd17609fc4714:200000:2b494fcab0dd4354af01dc169be2ad1c444f14c82b229086426cf82bb9213085b773c5c54186cf053341e4e95865df8e7543a5dba1c6ce9f380f58144f50aa67",
+      "role": "admin",
+      "createdAt": 1757232674675
+    }
+  ],
+  "items": [
+    {
+      "id": "c1f4a43b-bc7b-401e-b3fb-b8e3955cd224",
+      "name": "Aurora Hoodie",
+      "description": "Ultra-soft fleece hoodie with a minimalist silhouette and premium trims.",
+      "price": 6900,
+      "imageUrl": "https://images.unsplash.com/photo-1548883354-7622d0338908?q=80&w=1600&auto=format&fit=crop",
+      "category": "Apparel",
+      "createdAt": 1757232674675
+    },
+    {
+      "id": "95958bd6-8c17-4485-86d2-8b8f4bab002a",
+      "name": "Nova Sneakers",
+      "description": "Breathable knit sneakers engineered for all‑day comfort and style.",
+      "price": 12900,
+      "imageUrl": "https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1600&auto=format&fit=crop",
+      "category": "Footwear",
+      "createdAt": 1757232674675
+    },
+    {
+      "id": "9ab1ebda-3604-4b7f-9233-94d951f80a24",
+      "name": "Orbit Backpack",
+      "description": "Weatherproof everyday carry with padded laptop sleeve and organizer.",
+      "price": 9900,
+      "imageUrl": "https://images.unsplash.com/photo-1547949003-9792a18a2601?q=80&w=1600&auto=format&fit=crop",
+      "category": "Accessories",
+      "createdAt": 1757232674675
+    },
+    {
+      "id": "d00c8c84-98b0-477b-93d9-5c41c01f9489",
+      "name": "Lumen Tee",
+      "description": "Organic cotton tee with tailored fit and garment‑dyed finish.",
+      "price": 2900,
+      "imageUrl": "https://images.unsplash.com/photo-1520975693416-35a1cbad3d9d?q=80&w=1600&auto=format&fit=crop",
+      "category": "Apparel",
+      "createdAt": 1757232674675
+    }
+  ],
+  "carts": {
+    "d0b7c0d6-192f-4904-8384-943cea48f900": {
+      "id": "d0b7c0d6-192f-4904-8384-943cea48f900",
+      "lines": [],
+      "updatedAt": 1757232700827
+    },
+    "6c978a08-d551-4338-aa72-6042fb6efda9": {
+      "id": "6c978a08-d551-4338-aa72-6042fb6efda9",
+      "lines": [],
+      "updatedAt": 1757232705381
+    },
+    "1feb5a19-825a-47ec-b443-5f2e4f5de41d": {
+      "id": "1feb5a19-825a-47ec-b443-5f2e4f5de41d",
+      "lines": [],
+      "updatedAt": 1757232732858
+    },
+    "63135c09-615e-47c1-ab91-2be917fe4fbe": {
+      "id": "63135c09-615e-47c1-ab91-2be917fe4fbe",
+      "lines": [],
+      "updatedAt": 1757232735728
+    },
+    "5c318e4a-5a78-454a-8c2e-2b1305d8a6c4": {
+      "id": "5c318e4a-5a78-454a-8c2e-2b1305d8a6c4",
+      "lines": [],
+      "updatedAt": 1757232747396
+    },
+    "d7f4368d-2f2e-4bd6-a410-9837d33fb1b1": {
+      "id": "d7f4368d-2f2e-4bd6-a410-9837d33fb1b1",
+      "lines": [],
+      "updatedAt": 1757232761375
+    },
+    "562923d2-62fe-43fb-8c1a-d1618303e8d0": {
+      "id": "562923d2-62fe-43fb-8c1a-d1618303e8d0",
+      "lines": [
+        {
+          "itemId": "c1f4a43b-bc7b-401e-b3fb-b8e3955cd224",
+          "qty": 1
+        }
+      ],
+      "updatedAt": 1757232765765
+    },
+    "59bde9d9-3a46-4486-be7b-5968b8238b2f": {
+      "id": "59bde9d9-3a46-4486-be7b-5968b8238b2f",
+      "lines": [],
+      "updatedAt": 1757232766284
+    },
+    "439ff35c-8fde-41f4-9f1d-67dfbc910b5a": {
+      "id": "439ff35c-8fde-41f4-9f1d-67dfbc910b5a",
+      "lines": [
+        {
+          "itemId": "95958bd6-8c17-4485-86d2-8b8f4bab002a",
+          "qty": 1
+        }
+      ],
+      "updatedAt": 1757232767585
+    },
+    "15c05939-8232-4294-a9ac-f1a9c95e7c4f": {
+      "id": "15c05939-8232-4294-a9ac-f1a9c95e7c4f",
+      "lines": [],
+      "updatedAt": 1757232768104
+    },
+    "ced1c8f3-9bbd-46fe-b95c-f80597dc57a8": {
+      "id": "ced1c8f3-9bbd-46fe-b95c-f80597dc57a8",
+      "lines": [],
+      "updatedAt": 1757232770460
+    }
+  }
+}
